@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Roots of Responsibility",
+  "description": "An environmental stewardship app that empowers users to monitor local climate data and take responsibility for specific trees in their community.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
